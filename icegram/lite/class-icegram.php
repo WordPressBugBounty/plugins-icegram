@@ -360,7 +360,7 @@ if ( ! class_exists( 'Icegram' ) ) {
 				
 				$allowed_options = array(
 					'trial_to_premium_notice',
-					'ig_offer_pre_bfcm_2026',
+					'ig_offer_bfcm_2026',
 					'ig_new_admin_ui'
 				);
 
@@ -376,8 +376,8 @@ if ( ! class_exists( 'Icegram' ) ) {
 					update_option( 'ig_' . $option_name . '_date', gmdate( 'Y-m-d H:i:s'), false );
 				}
 				
-				if ( 'ig_offer_pre_bfcm_2026' === $option_name ) {
-					$url = "https://www.icegram.com/checkout/?buy-now=16542&qty=1&with-cart=1&page=6&coupon=bfcm-50-pre-2026&utm_source=in-app&utm_medium=banner&utm_id=bfcm-pre-sale-2026";
+				if ( 'ig_offer_bfcm_2026' === $option_name ) {
+					$url = "https://www.icegram.com/coupon-code/bfcm-50-2026/?buy-now=16542&qty=1&with-cart=1&page=6&utm_source=in-app&utm_medium=banner&utm_campaign=bfcm-2026-engage";
 					header( "Location: {$url}" );
 					exit();
 				} elseif( 'ig_new_admin_ui' === $option_name ) {
@@ -422,8 +422,8 @@ if ( ! class_exists( 'Icegram' ) ) {
 				$offer_end_time 	= $current_ist_time;
 				
 				if ( 'bfcm' === $offer_name ) {
-					$offer_start_time = strtotime( '2026-11-05 12:30:00' ); // Offer start time in IST
-					$offer_end_time   = strtotime( '2026-11-16 12:30:00' ); // Offer end time in IST
+					$offer_start_time = strtotime( '2026-11-18 12:30:00' ); // Offer start time in IST
+					$offer_end_time   = strtotime( '2026-11-30 23:59:59' ); // Offer end time in IST
 				}
 	
 				$is_offer_period = $current_ist_time >= $offer_start_time && $current_ist_time <= $offer_end_time;
@@ -1134,14 +1134,23 @@ if ( ! class_exists( 'Icegram' ) ) {
 			$skip_others               = $preview_mode = false;
 			$campaign_ids              = $message_ids = array();
 			
-		    // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- intentional read of 'shortcodes' from request for cache compatibility
-			$this->shortcode_instances = ( $this->cache_compatibility == 'yes' && ! empty( $_REQUEST['shortcodes'] ) ) ? array_map( 'sanitize_text_field', wp_unslash( $_REQUEST['shortcodes'] ) ) : $this->shortcode_instances;
+			// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- intentional read of 'shortcodes' from request for cache compatibility
+			if ( 'yes' === $this->cache_compatibility && ! empty( $_REQUEST['shortcodes'] ) && is_array( $_REQUEST['shortcodes'] ) ) {
+				// Each shortcode instance is an array (campaigns, messages, skip_others), so sanitize recursively.
+				// sanitize_text_field() on an array returns '', which breaks the loop below.
+				// Drop non-array entries here so every consumer of shortcode_instances (incl. get_valid_messages) is safe.
+				// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- intentional read of 'shortcodes' from request for cache compatibility
+				$this->shortcode_instances = array_filter( map_deep( wp_unslash( $_REQUEST['shortcodes'] ), 'sanitize_text_field' ), 'is_array' );
+			}
 
 			// Pull in message and campaign IDs from shortcodes - if set
 			if ( ! empty( $this->shortcode_instances ) ) {
 				foreach ( $this->shortcode_instances as $i => $value ) {
-					$cids = array_map( 'trim', (array) explode( ',', intval( $value['campaigns'] ) ) );
-					$mids = array_map( 'trim', (array) explode( ',', intval( $value['messages'] ) ) );
+					if ( ! is_array( $value ) ) {
+						continue;
+					}
+					$cids = array_map( 'trim', (array) explode( ',', intval( isset( $value['campaigns'] ) ? $value['campaigns'] : '' ) ) );
+					$mids = array_map( 'trim', (array) explode( ',', intval( isset( $value['messages'] ) ? $value['messages'] : '' ) ) );
 					if ( ! empty( $value['skip_others'] ) && $value['skip_others'] == 'yes' && ( ! empty( $cids ) || ! empty( $mids ) ) ) {
 						$skip_others = true;
 					}
@@ -1651,6 +1660,9 @@ if ( ! class_exists( 'Icegram' ) ) {
 						}
 						//set delay time -1 if shortcode with content
 						foreach ( $this->shortcode_instances as $i => $value ) {
+							if ( ! is_array( $value ) || empty( $value['campaigns'] ) || ! is_string( $value['campaigns'] ) ) {
+								continue;
+							}
 							$campaign_ids = explode( ',', $value['campaigns'] );
 							if ( ! empty( $value['with_content'] ) && in_array( $message_data['campaign_id'], $campaign_ids ) ) {
 								$message_data['delay_time'] = - 1;
