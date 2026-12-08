@@ -100,6 +100,8 @@ if ( ! class_exists( 'Icegram' ) ) {
 			add_action( 'admin_init', array( &$this, 'check_user_permission') );
 			add_action( 'admin_menu', array( &$this, 'remove_plugin_menu') );
 
+			add_action( 'wp_ajax_icegram_get_gallery_data', array( &$this, 'get_gallery_data' ) );
+
 			add_action( 'icegram_loaded', array( &$this, 'load_compat_classes' ) );
 
 			// execute shortcode in sidebar
@@ -996,37 +998,122 @@ if ( ! class_exists( 'Icegram' ) ) {
 
 		}
 
+		
+		
+		public function get_gallery_data() {
+			check_ajax_referer( 'icegram_gallery_data' );
+
+			if ( ! current_user_can( 'edit_posts' ) || ! current_user_can( 'unfiltered_html' )  ) {
+				wp_send_json_error(
+					__( 'You do not have permission to access the gallery.', 'icegram' ),
+					403
+				);
+			}
+
+			$cache_key = 'icegram_gallery_data_json';
+			$body      = get_transient( $cache_key );
+
+			if ( false === $body ) {
+				$response = wp_remote_get(
+					'https://www.icegram.com/gallery/wp-content/uploads/ig-gallery-templaes/engage/ig-galleryitem.json',
+					array(
+						'timeout' => 15,
+					)
+				);
+
+				if ( is_wp_error( $response ) ) {
+					wp_send_json_error(
+						__( 'Unable to load the gallery. Please try again in a few moments.', 'icegram' ),
+						502
+					);
+				}
+
+				if ( 200 !== (int) wp_remote_retrieve_response_code( $response ) ) {
+					wp_send_json_error(
+						__( 'Unable to load the gallery. Please try again in a few moments.', 'icegram' ),
+						502
+					);
+				}
+
+				$body = wp_remote_retrieve_body( $response );
+
+				if ( empty( trim( $body ) ) ) {
+					wp_send_json_error(
+						__( 'The gallery is currently unavailable. Please try again later.', 'icegram' ),
+						502
+					);
+				}
+
+				// Validate JSON.
+				$data = json_decode( $body );
+
+				if ( JSON_ERROR_NONE !== json_last_error() || null === $data ) {
+					wp_send_json_error( __( 'The gallery data could not be loaded. Please try again later.', 'icegram' ), 502 );
+				}
+
+				set_transient( $cache_key, $body, 12 * HOUR_IN_SECONDS );
+			}
+
+			// Validate cached or fetched response.
+			$data = json_decode( $body );
+
+			if ( JSON_ERROR_NONE !== json_last_error() || null === $data ) {
+				delete_transient( $cache_key );
+
+				wp_send_json_error( __( 'The gallery data could not be loaded. Please try again later.', 'icegram' ), 502 );
+			}
+
+			wp_send_json( $data );
+		}
+
 		public static function gallery_screen() {
 			global $icegram;
-			
-			//check for new gallery item
-			// Enqueue Tailwind CSS for gallery
+
 			wp_enqueue_style( 'ig_gallery_tailwindcss', $icegram->plugin_url . '/assets/css/tailwind.css', array(), $icegram->version . '-' . filemtime( $icegram->plugin_path . '/assets/css/tailwind.css' ) );
 
 			wp_enqueue_script( 'ig_gallery_mithril_js', ICEGRAM_PLUGIN_URL . 'new-template-gallery/mithril.min.js', array(), $icegram->version, true );
 
-			wp_register_script( 'ig_gallery_js', ICEGRAM_PLUGIN_URL . 'new-template-gallery/gallery-new.js', array( 'ig_gallery_mithril_js' ), $icegram->version . '-' . filemtime( ICEGRAM_PLUGIN_DIR . 'new-template-gallery/gallery-new.js' ), true );
+			$gallery_js_path = ICEGRAM_PLUGIN_DIR .
+				'new-template-gallery/gallery-new.js';
 
-				if ( ! wp_script_is( 'ig_gallery_js' ) ) { 
-					wp_enqueue_script( 'ig_gallery_js' );
-					$ig_plan = ( $icegram->is_plus() ) ? 4 : ( ( $icegram->is_pro() ) ? 2 : ( ( $icegram->is_max() ) ? 3 : 0 ) );
+			wp_enqueue_script(
+				'ig_gallery_js',
+				ICEGRAM_PLUGIN_URL . 'new-template-gallery/gallery-new.js',
+				array( 'ig_gallery_mithril_js' ),
+				file_exists( $gallery_js_path )
+					? filemtime( $gallery_js_path )
+					: $icegram->version,
+				true
+			);
 
-					wp_localize_script( 'ig_gallery_js', '_wpThemeSettings', array(
-						'settings'			=> array(
-							'ig_plan'       => $ig_plan,
-							'ig_cat_api_url' => 'https://www.icegram.com/gallery/wp-json/wp/v2/custom_category?orderby=meta_value&meta_key=updated_at&order=desc&per_page=100', // phpcs:ignore WordPress.DB.SlowDBQuery.slow_query_meta_key
-							'ig_projects_api_url' => 'https://www.icegram.com/gallery/wp-json/wp/v2/galleryitem',
-							'ig_img_path' => ICEGRAM_PLUGIN_URL . 'lite/assets/images/',
-							'ajax_url' => admin_url( 'admin-ajax.php' ),
-							'dismiss_discount_nonce' => wp_create_nonce( 'ig-dissmiss-discount-notice' ),
-							'discount_notice_dismissed' => get_option( 'ig_discount_notice_dismissed', 'no' ),
-							'unlock_discount_nonce' => wp_create_nonce( 'ig-unlock-discount-notice' ),
-							'unlock_discount_notice' => get_option( 'ig_unlock_discount_notice', 'no' )
-						)
-					));
-				}
-			echo '<div id="ig-gallery-root" class="p-4 ig-gallery-wrap"></div>';
-		}	
+			$ig_plan = ( $icegram->is_plus() ) ? 4 : ( ( $icegram->is_pro() ) ? 2 : ( ( $icegram->is_max() ) ? 3 : 0 ) );
+
+			$gallery_json_url = add_query_arg(
+				array(
+					'action'      => 'icegram_get_gallery_data',
+					'_ajax_nonce' => wp_create_nonce( 'icegram_gallery_data' ),
+				),
+				admin_url( 'admin-ajax.php' )
+			);
+
+			wp_localize_script(
+				'ig_gallery_js',
+				'_wpThemeSettings',
+				array(
+					'settings' => array(
+						'ig_plan'     => $ig_plan,
+						'ajax_url'    => admin_url( 'admin-ajax.php' ),
+						'pricing_url' => 'https://www.icegram.com/pricing/',
+						'use_url'     => admin_url( 'edit.php?post_type=ig_campaign' ),
+						'import_gallery_nonce' => wp_create_nonce( 'import_gallery_item' ),
+						'cmapaign_preview_url' => 'https://www.icegram.com/gallery/wp-content/uploads/ig-gallery-templaes/engage/engage-gallery/index.html?campaign_id=',
+						'gallery_json_url'     => $gallery_json_url,
+					),
+				)
+			);
+
+			echo '<div id="ig-gallery-root" class="p-4 ig-gallery-wrap" data-gallery-json="'.esc_attr( $gallery_json_url ).'"></div>';
+		}
 
 		public function branding_data_remove( $icegram_branding_data ) {
 			if ( ! empty( $icegram_branding_data ) && 'yes' != get_option( 'icegram_share_love', 'no' ) ) {
@@ -1305,8 +1392,7 @@ if ( ! class_exists( 'Icegram' ) ) {
 
 			$this->collect_js_and_css( $icegram_data );
 			if ( $this->cache_compatibility === 'yes' ) {
-				echo wp_json_encode( $icegram_data );
-				wp_die();
+				wp_send_json( $icegram_data );
 			} else {
 				wp_localize_script( 'icegram_main_js', 'icegram_data', $icegram_data );
 			}
@@ -2128,6 +2214,21 @@ if ( ! class_exists( 'Icegram' ) ) {
              if ( empty( $action ) || 'fetch_messages' !== $action || empty( $campaign_id ) || empty( $gallery_item ) ) {
                 return;
             }
+			
+			if ( ! check_ajax_referer( 'import_gallery_item', '_ajax_nonce', false ) ) {
+				wp_send_json_error(
+					__( 'Your session has expired. Please refresh the page and try again.', 'icegram' ),
+					403
+				);
+			}
+			
+			if ( ! current_user_can( 'edit_posts' ) || ! current_user_can( 'unfiltered_html' ) ) {
+				wp_send_json_error(
+					__( 'You do not have permission to import gallery items.', 'icegram' ),
+					403
+				);
+			}
+			
             $url = 'https://www.icegram.com/gallery/wp-admin/admin-ajax.php?utm_source=ig_inapp&utm_campaign=ig_gallery&utm_medium=' . $campaign_id;
             // phpcs:ignore WordPress.Security.NonceVerification.Recommended
             $params                 = $_REQUEST;
@@ -2139,6 +2240,7 @@ if ( ! class_exists( 'Icegram' ) ) {
             );
             $response               = wp_remote_request( $url, $options );
             $response_code          = wp_remote_retrieve_response_code( $response );
+			
             if ( $response_code == 200 ) {
                 $new_campaign_ids = $this->import( json_decode( $response['body'], true ) );
                 if ( ! empty( $new_campaign_ids ) ) {
@@ -2624,7 +2726,26 @@ if ( ! class_exists( 'Icegram' ) ) {
 			$cache_compatibility = icegram_get_request_data( 'cache_compatibility', '', false );
 
 			if ( 'yes' === $cache_compatibility ) {
-		        $pageURL = icegram_get_request_data( 'referral_url', '', false );				
+				$pageURL = icegram_get_request_data( 'referral_url', '', false );
+				if ( ! is_string( $pageURL ) || '' === $pageURL ) {
+					return '';
+				}
+
+				$pageURL = esc_url_raw( $pageURL, array( 'http', 'https' ) );
+				$page_url_parts = wp_parse_url( $pageURL );
+				$home_url_parts = wp_parse_url( home_url( '/' ) );
+
+				if (
+					! is_array( $page_url_parts ) ||
+					! is_array( $home_url_parts ) ||
+					empty( $page_url_parts['scheme'] ) ||
+					empty( $page_url_parts['host'] ) ||
+					empty( $home_url_parts['host'] ) ||
+					! in_array( strtolower( $page_url_parts['scheme'] ), array( 'http', 'https' ), true ) ||
+					strtolower( $page_url_parts['host'] ) !== strtolower( $home_url_parts['host'] )
+				) {
+					return '';
+				}
 			} else {
 				$pageURL = 'http';
 				if ( isset( $_SERVER["HTTPS"] ) ) {

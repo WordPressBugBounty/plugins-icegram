@@ -18,7 +18,13 @@ if ( ! class_exists( 'Icegram_Compat_gravityforms' ) ) {
 		}
 
 		function change_form_action_url( $form_tag, $form ) {
-			$form_tag = preg_replace( "|action='(.*?)'|", "action='".Icegram::get_current_page_url()."'", $form_tag );
+			$form_tag = preg_replace_callback(
+				"|action='(.*?)'|",
+				function ( $matches ) {
+					return "action='" . esc_url( Icegram::get_current_page_url() ) . "'";
+				},
+				$form_tag
+			);
 			return $form_tag;
 		}
 
