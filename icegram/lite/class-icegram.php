@@ -121,7 +121,6 @@ if ( ! class_exists( 'Icegram' ) ) {
 				add_action( 'wp_ajax_nopriv_icegram_event_track', array( &$this, 'icegram_event_track' ) );
 				add_action( 'wp_ajax_es_list_subscribe', array( &$this, 'es_list_subscribe' ) );
 				add_action( 'wp_ajax_icegram_run_housekeeping', array( &$this, 'run_housekeeping' ) );
-				add_action( 'wp_ajax_ig_save_gallery_data', array( &$this, 'save_gallery_data' ) );
 			}
 		}
 
@@ -799,6 +798,12 @@ if ( ! class_exists( 'Icegram' ) ) {
 			if ( ! $current_db_version || version_compare( $current_db_version, '1.2', '<' ) ) {
 				include( 'updates/icegram-update-1.2.php' );
 			}
+
+			// Read again: the 1.2 update above may have just changed it.
+			$current_db_version = get_option( 'icegram_db_version' );
+			if ( ! $current_db_version || version_compare( $current_db_version, '1.3', '<' ) ) {
+				include( 'updates/icegram-update-1.3.php' );
+			}
 		}
 
 		public function admin_menus() {
@@ -857,149 +862,6 @@ if ( ! class_exists( 'Icegram' ) ) {
 			}
 		}
 
-		public function check_for_gallery_items( $force_update = false ) {
-			global $icegram;
-
-			if ( $force_update === true || false === ( $ig_last_gallery_item_update = get_transient( 'ig_last_gallery_item_update' ) ) ) {
-				// $url_for_gallery_item = 'https://www.icegram.com/gallery/wp-json/wp/v2/galleryitem?per_page=200&page=1';
-				$url_for_gallery_item = 'https://www.icegram.com/gallery/wp-json/wp/v2/galleryitem?filter[posts_per_page]=200';
-				$ig_gallery_json      = wp_remote_get( $url_for_gallery_item );
-				
-				if ( ! is_wp_error( $ig_gallery_json ) ) {
-					$ig_gallery_json = ( wp_remote_retrieve_body( $ig_gallery_json ) );
-					if ( ! empty( $ig_gallery_json ) ) {
-						update_option( 'ig_last_gallery_items', $ig_gallery_json );
-					}
-				} else {
-					update_option( 'requested_gallery_item_with_ajax', 'yes' );
-					?>
-	                <script type="text/javascript">
-						jQuery(document).ready(function () {
-							jQuery.ajax({
-								url: '<?php echo esc_url( $url_for_gallery_item ); ?>',
-								method: 'GET',
-								dataType: 'json',
-								success: function (response) {
-									if (response != undefined && response != '') {
-										//ajax to save data
-										jQuery.ajax({
-											url: '<?php echo esc_url( admin_url( 'admin-ajax.php' ) ); ?>',
-											method: 'POST',
-											dataType: 'json',
-											data: {
-												action: 'ig_save_gallery_data',
-												galleryitems: JSON.stringify(response),
-												security: '<?php echo esc_js( wp_create_nonce( 'gallery-save-data' ) ); ?>'
-											},
-											success: function (res) {
-												if (res != undefined && res != '' && res.success != undefined && res.success == 'yes') {
-													// All done.
-												}
-											}
-										});
-									}
-								},
-								error: function (response) {
-									console.log(response, 'res');
-
-								}
-							});
-						});
-	                </script>
-				<?php }
-				$url_for_categories = 'https://www.icegram.com/gallery/wp-json/wp/v2/custom_cat?filter[orderby]=parent&order=desc';
-				$options            = array(
-					'timeout' => 15,
-					'method'  => 'GET',
-					'body'    => ''
-				);
-				$response           = wp_remote_request( $url_for_categories, $options );
-				$response_code      = wp_remote_retrieve_response_code( $response );
-				// $body = json_decode($response['body'] ,true);
-				if ( $response_code == 200 ) {
-					$categories = json_decode( $response['body'], true );
-					$cat_list   = array();
-					foreach ( $categories as $category ) {
-						if ( $category['parent'] == 0 ) {
-							$cat_list[ $category['term_id'] ]['name']    = $category['name'];
-							$cat_list[ $category['term_id'] ]['slug']    = $category['slug'];
-							$cat_list[ $category['term_id'] ]['term_id'] = $category['term_id'];
-						} else {
-							$cat_list[ $category['parent'] ]['list'][] = $category;
-						}
-					}
-					$featured_cat = $cat_list[53];
-					unset( $cat_list[53] );
-					array_unshift( $cat_list, $featured_cat );
-					update_option( 'ig_cat_list', $cat_list );
-				} else {
-					?>
-	                <script type="text/javascript">
-						jQuery(document).ready(function () {
-							jQuery.ajax({
-								url: '<?php echo esc_url( $url_for_categories ); ?>',
-								method: 'GET',
-								dataType: 'json',
-								success: function (response) {
-
-									if (response != undefined && response != '') {
-										//ajax to save data
-										jQuery.ajax({
-											url: '<?php echo esc_url( admin_url( 'admin-ajax.php' ) ); ?>',
-											method: 'POST',
-											dataType: 'json',
-											data: {
-												action: 'ig_save_gallery_data',
-												categories: response,
-												security: '<?php echo esc_js( wp_create_nonce( 'gallery-save-data' ) ); ?>'
-											},
-											success: function (res) {
-												if (res != undefined && res != '' && res.success != undefined && res.success == 'yes') {
-													// All done.
-												}
-											}
-										});
-									}
-								},
-								error: function (response) {
-									console.log(response, 'res');
-
-								}
-							});
-						});
-	                </script>
-					<?php
-				}
-				set_transient( 'ig_last_gallery_item_update', current_time( 'timestamp' ), 24 * HOUR_IN_SECONDS ); // 1 day
-			}
-		}
-
-		public function save_gallery_data() {
-			check_ajax_referer( 'gallery-save-data', 'security' );
-			if ( current_user_can( 'manage_options' ) ) {
-				if ( ! empty( $_REQUEST ) && ! empty( $_REQUEST['galleryitems'] ) ) {
-					$ig_gallery_json = stripslashes( sanitize_text_field( wp_unslash( $_REQUEST['galleryitems'] ) ) );
-					update_option( 'ig_last_gallery_items', $ig_gallery_json );
-				}
-				if ( ! empty( $_REQUEST ) && ! empty( $_REQUEST['categories'] ) ) {
-					$categories = array_map( 'sanitize_text_field', wp_unslash( $_REQUEST['categories'] ) );
-					$cat_list   = array();
-					foreach ( $categories as $category ) {
-						if ( $category['parent'] == 0 ) {
-							$cat_list[ $category['term_id'] ]['name'] = $category['name'];
-							$cat_list[ $category['term_id'] ]['slug'] = $category['slug'];
-						} else {
-							$cat_list[ $category['parent'] ]['list'][] = $category;
-						}
-					}
-					update_option( 'ig_cat_list', $cat_list );
-				}
-			}
-
-		}
-
-		
-		
 		public function get_gallery_data() {
 			check_ajax_referer( 'icegram_gallery_data' );
 

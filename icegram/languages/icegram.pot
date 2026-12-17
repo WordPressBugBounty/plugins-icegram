@@ -1,48 +1,49 @@
-# Copyright (C) 2025 icegram
+# Copyright (C) 2026 icegram
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Icegram Engage - Popups, Optins, CTAs & lot more... 3.1.36\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/icegram\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2025-12-11T10:21:16+01:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-17T10:43:18+01:00\n"
+"Project-Id-Version: Icegram Engage – Popups, Optins, CTAs & Lead Generation 3.1.53\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/icegram\n"
 "X-Domain: icegram\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: icegram.php
-msgid "Icegram Engage - Popups, Optins, CTAs & lot more..."
+#: icegram.php:5
+msgid "Icegram Engage – Popups, Optins, CTAs & Lead Generation"
 msgstr ""
 
 #. Plugin URI of the plugin
 #. Author URI of the plugin
-#: icegram.php
+#: icegram.php:7
+#: icegram.php:19
 msgid "https://www.icegram.com/"
 msgstr ""
 
 #. Description of the plugin
-#: icegram.php
-msgid "All in one solution to inspire, convert and engage your audiences. Action bars, Popup windows, Messengers, Toast notifications and more. Awesome themes and powerful rules."
+#: icegram.php:9
+msgid "Create high-converting popups, email optins, and CTAs in minutes. Capture leads, grow your email list, and convert visitors into customers—without coding."
 msgstr ""
 
 #. Author of the plugin
-#: icegram.php
+#: icegram.php:17
 msgid "icegram"
 msgstr ""
 
 #. translators: %s: Link to Icegram Engage upgrade
-#: icegram.php:57
+#: icegram.php:58
 #, php-format
 msgid "You are using older version of <strong>Icegram Engage</strong> plugin. It won't work because it needs plugin to be updated. Please update %s plugin."
 msgstr ""
 
-#: icegram.php:58
-#: lite/class-icegram.php:1775
+#: icegram.php:59
+#: lite/class-icegram.php:1847
 msgid "Icegram Engage"
 msgstr ""
 
@@ -59,725 +60,746 @@ msgid "Subject"
 msgstr ""
 
 #: lite/about-icegram.php:147
-#: lite/class-icegram.php:1802
-#: lite/classes/class-icegram-campaign-admin.php:369
-#: lite/classes/class-icegram-campaign-admin.php:387
+#: lite/class-icegram.php:1874
+#: lite/classes/class-icegram-campaign-admin.php:376
+#: lite/classes/class-icegram-campaign-admin.php:394
 #: max/classes/class-ig-split-testing.php:380
 msgid "Message"
 msgstr ""
 
-#: lite/about-icegram.php:195
+#: lite/about-icegram.php:196
 msgid "Welcome to Icegram Engage."
 msgstr ""
 
-#: lite/about-icegram.php:196
+#: lite/about-icegram.php:197
 msgid "Your sample campaign is ready!"
 msgstr ""
 
-#: lite/about-icegram.php:198
+#: lite/about-icegram.php:199
 msgid "Preview Your First Campaign"
 msgstr ""
 
-#: lite/about-icegram.php:199
+#: lite/about-icegram.php:200
 msgid "OR"
 msgstr ""
 
-#: lite/about-icegram.php:200
+#: lite/about-icegram.php:201
 msgid "Edit & Publish it."
 msgstr ""
 
 #. translators: %s is the plugin version
-#: lite/about-icegram.php:206
+#: lite/about-icegram.php:207
 #, php-format
 msgid "Version: %s"
 msgstr ""
 
-#: lite/about-icegram.php:210
+#: lite/about-icegram.php:211
 msgid "Questions? Need Help?"
 msgstr ""
 
-#: lite/about-icegram.php:211
-#: lite/about-icegram.php:318
+#: lite/about-icegram.php:212
+#: lite/about-icegram.php:319
 msgid "Contact Us"
 msgstr ""
 
-#: lite/about-icegram.php:219
+#: lite/about-icegram.php:220
 msgid "Do read Icegram Engage's core concepts below to understand how you can use Icegram Engage to "
 msgstr ""
 
-#: lite/about-icegram.php:220
+#: lite/about-icegram.php:221
 msgid "inspire, convert and engage"
 msgstr ""
 
-#: lite/about-icegram.php:221
+#: lite/about-icegram.php:222
 msgid "your audience."
 msgstr ""
 
-#: lite/about-icegram.php:225
-#: lite/class-icegram.php:1801
-#: lite/class-icegram.php:1807
-#: lite/class-icegram.php:1813
-#: lite/classes/class-icegram-campaign-admin.php:286
-#: lite/classes/class-icegram-campaign-admin.php:299
+#: lite/about-icegram.php:226
+#: lite/class-icegram.php:1873
+#: lite/class-icegram.php:1879
+#: lite/class-icegram.php:1885
+#: lite/classes/class-icegram-campaign-admin.php:293
+#: lite/classes/class-icegram-campaign-admin.php:306
 msgid "Messages"
 msgstr ""
 
-#: lite/about-icegram.php:227
+#: lite/about-icegram.php:228
 msgid "A 'Message' is a communication you want to deliver to your audience."
 msgstr ""
 
-#: lite/about-icegram.php:228
+#: lite/about-icegram.php:229
 msgid "And Icegram Engage comes with not one, but four message types."
 msgstr ""
 
-#: lite/about-icegram.php:229
+#: lite/about-icegram.php:230
 msgid "Different message types look and behave differently, but they all have many common characteristics. For instance, most message types will allow you to set a headline, a body text, label for the ‘call to action’ button, a link for that button, theme and styling options, animation effect and position on screen where that message should show."
 msgstr ""
 
-#: lite/about-icegram.php:233
-#: lite/gallery.php:395
+#: lite/about-icegram.php:234
 msgid "Action Bar"
 msgstr ""
 
-#: lite/about-icegram.php:235
+#: lite/about-icegram.php:236
 msgid "An action bar is a proven attention grabber. It shows up as a solid bar either at top or bottom. Use it for your most important messages or time sensitive announcements. Put longer content in it and it acts like a collapsible panel!"
 msgstr ""
 
-#: lite/about-icegram.php:236
-#: lite/gallery.php:411
+#: lite/about-icegram.php:237
 msgid "Messenger"
 msgstr ""
 
-#: lite/about-icegram.php:238
+#: lite/about-icegram.php:239
 msgid "A messenger is best used to invoke interest while your visitor is reading your content. Users perceive it as something new, important and urgent and are highly likely to click on it."
 msgstr ""
 
-#: lite/about-icegram.php:242
+#: lite/about-icegram.php:243
 msgid "Toast Notification"
 msgstr ""
 
-#: lite/about-icegram.php:244
+#: lite/about-icegram.php:245
 msgid "Want to alert your visitor about some news, an update from your blog, a social proof or an offer? Use Icegram Engage’s unique toast notification, it will catch their attention, let them click on the message, and disappear after a while."
 msgstr ""
 
-#: lite/about-icegram.php:245
-#: lite/gallery.php:387
+#: lite/about-icegram.php:246
 msgid "Popup"
 msgstr ""
 
-#: lite/about-icegram.php:247
+#: lite/about-icegram.php:248
 msgid "Lightbox popup windows are most widely used for lead capture, promotions and additional content display. Ask visitors to sign up to your newsletter, or like you on social networks, or tell them about a special offer..."
 msgstr ""
 
-#: lite/about-icegram.php:256
-#: lite/class-icegram.php:129
-#: lite/class-icegram.php:1763
+#: lite/about-icegram.php:257
+#: lite/class-icegram.php:132
+#: lite/class-icegram.php:1835
 msgid "Campaigns"
 msgstr ""
 
-#: lite/about-icegram.php:258
+#: lite/about-icegram.php:259
 msgid "Campaign = Messages + Rules"
 msgstr ""
 
-#: lite/about-icegram.php:259
+#: lite/about-icegram.php:260
 msgid "A campaign allows sequencing multiple messages and defining targeting rules. Create different campaigns for different marketing goals. Icegram Engage supports showing multiple campaigns on any page."
 msgstr ""
 
-#: lite/about-icegram.php:260
+#: lite/about-icegram.php:261
 msgid "You can always preview your campaign to ensure campaign works the way you want, before making it live."
 msgstr ""
 
-#: lite/about-icegram.php:264
+#: lite/about-icegram.php:265
 msgid "Multiple Messages & Sequencing"
 msgstr ""
 
-#: lite/about-icegram.php:266
+#: lite/about-icegram.php:267
 msgid "Add one or as many messages to a campaign as you want. Also choose the number of seconds after which each message should show up. Showing multiple messages for same goal, but with slightly different content / presentation, greatly improves conversions."
 msgstr ""
 
-#: lite/about-icegram.php:270
+#: lite/about-icegram.php:271
 msgid "Targeting Rules"
 msgstr ""
 
-#: lite/about-icegram.php:272
+#: lite/about-icegram.php:273
 msgid "You can control who sees a campaign – and on what device, which pages does it show on, and what time period will it stay active for. You can run different campaigns with different rules to maximize engagement."
 msgstr ""
 
-#: lite/about-icegram.php:281
+#: lite/about-icegram.php:282
 msgid "FAQ / Common Problems"
 msgstr ""
 
-#: lite/about-icegram.php:284
+#: lite/about-icegram.php:285
 msgid "Messages look broken / formatting is weird..."
 msgstr ""
 
-#: lite/about-icegram.php:285
+#: lite/about-icegram.php:286
 msgid "This is most likely due to CSS conflicts with current theme. We suggest using simple formatting for messages. You can also write custom CSS in your theme to fix any problems."
 msgstr ""
 
-#: lite/about-icegram.php:287
+#: lite/about-icegram.php:288
 msgid "Extra Line Breaks / Paragraphs in messages..."
 msgstr ""
 
-#: lite/about-icegram.php:288
+#: lite/about-icegram.php:289
 msgid "Go to HTML mode in content editor and pull your custom HTML code all together in one line. Don't leave blank lines between two tags. That should fix it."
 msgstr ""
 
-#: lite/about-icegram.php:290
+#: lite/about-icegram.php:291
+#: lite/classes/class-icegram-pricing.php:1148
 msgid "How do I add custom CSS for messages?"
 msgstr ""
 
-#: lite/about-icegram.php:291
+#: lite/about-icegram.php:292
 msgid "You can use custom CSS/JS inline in your message HTML. You can also use your theme's custom JS / CSS feature to add your changes."
 msgstr ""
 
-#: lite/about-icegram.php:293
+#: lite/about-icegram.php:294
 msgid "Optin Forms / Mailing service integration..."
 msgstr ""
 
-#: lite/about-icegram.php:294
+#: lite/about-icegram.php:295
 msgid "You can embed any optin / subscription form to your Icegram Engage messages using 'Embed Form' button above text editor. Paste in form HTML code and let Icegram Engage clean it up! You may even use a shortcode if you are using a WP plugin from your newsletter / lead capture service."
 msgstr ""
 
-#: lite/about-icegram.php:296
+#: lite/about-icegram.php:297
 msgid "How many messages should I show on a page?"
 msgstr ""
 
-#: lite/about-icegram.php:297
+#: lite/about-icegram.php:298
 msgid "While Icegram Engage provides you lots of different message types and ability to add multiple messages to a campaign, we discourage you to go overboard. We've observed two messages on a page work well, but YMMV!"
 msgstr ""
 
-#: lite/about-icegram.php:303
+#: lite/about-icegram.php:304
 msgid "Preview does not work / not refreshing..."
 msgstr ""
 
-#: lite/about-icegram.php:304
+#: lite/about-icegram.php:305
 msgid "Doing a browser refresh while previewing will not show your most recent changes. Click 'Preview' button to see a preview with your latest changes."
 msgstr ""
 
-#: lite/about-icegram.php:306
+#: lite/about-icegram.php:307
+#: lite/classes/class-icegram-pricing.php:1196
 msgid "Can I use shortcodes in a message?"
 msgstr ""
 
-#: lite/about-icegram.php:307
+#: lite/about-icegram.php:308
+#: lite/classes/class-icegram-pricing.php:1205
 msgid "Yes! Messages support shortcodes. You may need to adjust CSS so the shortcode output looks good in your message."
 msgstr ""
 
-#: lite/about-icegram.php:309
+#: lite/about-icegram.php:310
 msgid "WPML / Multilingual usage..."
 msgstr ""
 
-#: lite/about-icegram.php:310
+#: lite/about-icegram.php:311
 msgid "Go to <code>Messages</code> from Icegram Engage menu. Edit a message and translate it like any other post. Icegram Engage will show translated message where possible. Choose <code>All posts</code> under WPML Language setting - Blog Posts to display, to fall back to default language messages."
 msgstr ""
 
-#: lite/about-icegram.php:314
+#: lite/about-icegram.php:315
 msgid "I can't find a way to do X..."
 msgstr ""
 
-#: lite/about-icegram.php:315
+#: lite/about-icegram.php:316
 msgid "Icegram Engage is actively developed. If you can't find your favorite feature (or have a suggestion) contact us. We'd love to hear from you."
 msgstr ""
 
-#: lite/about-icegram.php:317
+#: lite/about-icegram.php:318
 msgid "I'm facing a problem and can't find a way out..."
 msgstr ""
 
-#: lite/about-icegram.php:318
+#: lite/about-icegram.php:319
 msgid ", provide as much detail of the problem as you can. We will try to solve the problem ASAP."
 msgstr ""
 
-#: lite/class-icegram.php:130
+#: lite/class-icegram.php:133
 msgid "Docs"
 msgstr ""
 
-#: lite/class-icegram.php:131
+#: lite/class-icegram.php:134
 msgid "Go Premium"
 msgstr ""
 
-#: lite/class-icegram.php:156
+#: lite/class-icegram.php:159
 msgid "Rate Icegram"
 msgstr ""
 
-#: lite/class-icegram.php:157
-#: lite/classes/class-icegram-pricing.php:836
+#: lite/class-icegram.php:160
 msgid "Support"
 msgstr ""
 
-#: lite/class-icegram.php:229
+#: lite/class-icegram.php:256
 msgid "Get 200 Free Emails Every Month!"
 msgstr ""
 
 #. translators: %s is the name of the product (Icegram Mailer)
-#: lite/class-icegram.php:236
+#: lite/class-icegram.php:263
 #, php-format
 msgid "Start sending with confidence. No setup needed, no SMTP headaches. Enjoy 200 emails per month absolutely free with <span style=\"font-weight: 700;\">%s</span>."
 msgstr ""
 
-#: lite/class-icegram.php:415
+#: lite/class-icegram.php:442
 msgid "Free Add-ons, Proven Marketing Tricks and  Updates"
 msgstr ""
 
-#: lite/class-icegram.php:422
+#: lite/class-icegram.php:449
 msgid "Get add-ons and tips..."
 msgstr ""
 
 #. translators: %s is a link to the privacy policy
-#: lite/class-icegram.php:438
+#: lite/class-icegram.php:465
 #, php-format
 msgid "I have read and agreed to our %s."
 msgstr ""
 
-#: lite/class-icegram.php:439
+#: lite/class-icegram.php:466
 msgid "Privacy Policy"
 msgstr ""
 
-#: lite/class-icegram.php:551
+#: lite/class-icegram.php:578
 msgid "Your subscription was successful! Kindly check your mailbox and confirm your subscription."
 msgstr ""
 
-#: lite/class-icegram.php:585
+#: lite/class-icegram.php:612
 msgid "Housekeeping"
 msgstr ""
 
-#: lite/class-icegram.php:589
+#: lite/class-icegram.php:616
 msgid "Remove all Icegram Engage shortcodes"
 msgstr ""
 
-#: lite/class-icegram.php:594
+#: lite/class-icegram.php:621
 msgid "Remove all Icegram Engage campaigns and messages"
 msgstr ""
 
-#: lite/class-icegram.php:598
+#: lite/class-icegram.php:625
 msgid "Clean Up"
 msgstr ""
 
-#: lite/class-icegram.php:607
+#: lite/class-icegram.php:634
 msgid "You won't be able to recover this data once you proceed. Do you really want to perform this action?"
 msgstr ""
 
-#: lite/class-icegram.php:622
+#: lite/class-icegram.php:649
 msgid "Done!"
 msgstr ""
 
-#: lite/class-icegram.php:778
+#: lite/class-icegram.php:811
 #: lite/ig-dashboard.php:78
 msgid "Dashboard"
 msgstr ""
 
-#: lite/class-icegram.php:782
+#: lite/class-icegram.php:815
 msgid "Welcome to Icegram"
 msgstr ""
 
-#: lite/class-icegram.php:783
+#: lite/class-icegram.php:816
 msgid "Template Gallery"
 msgstr ""
 
-#: lite/class-icegram.php:785
+#: lite/class-icegram.php:818
 msgid "Settings"
 msgstr ""
 
-#: lite/class-icegram.php:787
+#: lite/class-icegram.php:820
 msgid "Docs & Support"
 msgstr ""
 
-#: lite/class-icegram.php:797
+#: lite/class-icegram.php:830
 msgid "🔥 Go Max"
 msgstr ""
 
-#: lite/class-icegram.php:1161
+#: lite/class-icegram.php:870
+msgid "You do not have permission to access the gallery."
+msgstr ""
+
+#: lite/class-icegram.php:888
+#: lite/class-icegram.php:895
+msgid "Unable to load the gallery. Please try again in a few moments."
+msgstr ""
+
+#: lite/class-icegram.php:904
+msgid "The gallery is currently unavailable. Please try again later."
+msgstr ""
+
+#: lite/class-icegram.php:913
+#: lite/class-icegram.php:925
+msgid "The gallery data could not be loaded. Please try again later."
+msgstr ""
+
+#: lite/class-icegram.php:1184
 msgid "Powered by Icegram"
 msgstr ""
 
-#: lite/class-icegram.php:1205
+#: lite/class-icegram.php:1228
 msgid "Show More"
 msgstr ""
 
-#: lite/class-icegram.php:1416
+#: lite/class-icegram.php:1439
 msgid "An error has occured. Please try again later."
 msgstr ""
 
-#: lite/class-icegram.php:1764
+#: lite/class-icegram.php:1836
 msgid "Campaign"
 msgstr ""
 
-#: lite/class-icegram.php:1765
-#: lite/class-icegram.php:1766
+#: lite/class-icegram.php:1837
+#: lite/class-icegram.php:1838
 msgid "Add New Campaign"
 msgstr ""
 
-#: lite/class-icegram.php:1767
+#: lite/class-icegram.php:1839
 msgid "Edit Campaign"
 msgstr ""
 
-#: lite/class-icegram.php:1768
+#: lite/class-icegram.php:1840
 msgid "New Campaign"
 msgstr ""
 
-#: lite/class-icegram.php:1769
+#: lite/class-icegram.php:1841
 msgid "All Campaigns"
 msgstr ""
 
-#: lite/class-icegram.php:1770
+#: lite/class-icegram.php:1842
 msgid "View Campaign"
 msgstr ""
 
-#: lite/class-icegram.php:1771
+#: lite/class-icegram.php:1843
 msgid "Search Campaigns"
 msgstr ""
 
-#: lite/class-icegram.php:1772
+#: lite/class-icegram.php:1844
 msgid "No campaigns found"
 msgstr ""
 
-#: lite/class-icegram.php:1773
+#: lite/class-icegram.php:1845
 msgid "No campaigns found in Trash"
 msgstr ""
 
-#: lite/class-icegram.php:1803
+#: lite/class-icegram.php:1875
 msgid "Create New"
 msgstr ""
 
-#: lite/class-icegram.php:1804
+#: lite/class-icegram.php:1876
 msgid "Create New Message"
 msgstr ""
 
-#: lite/class-icegram.php:1805
+#: lite/class-icegram.php:1877
 msgid "Edit Message"
 msgstr ""
 
-#: lite/class-icegram.php:1806
+#: lite/class-icegram.php:1878
 msgid "New Message"
 msgstr ""
 
-#: lite/class-icegram.php:1808
+#: lite/class-icegram.php:1880
 msgid "View Message"
 msgstr ""
 
-#: lite/class-icegram.php:1809
+#: lite/class-icegram.php:1881
 msgid "Search Messages"
 msgstr ""
 
-#: lite/class-icegram.php:1810
+#: lite/class-icegram.php:1882
 msgid "No messages found"
 msgstr ""
 
-#: lite/class-icegram.php:1811
+#: lite/class-icegram.php:1883
 msgid "No messages found in Trash"
 msgstr ""
 
-#: lite/class-icegram.php:1855
+#: lite/class-icegram.php:1927
 msgid "You do not have permission to access this page."
 msgstr ""
 
-#: lite/class-icegram.php:2628
+#: lite/class-icegram.php:2082
+msgid "Your session has expired. Please refresh the page and try again."
+msgstr ""
+
+#: lite/class-icegram.php:2089
+msgid "You do not have permission to import gallery items."
+msgstr ""
+
+#: lite/class-icegram.php:2735
 msgid "Copy"
 msgstr ""
 
-#: lite/class-icegram.php:2802
-#: lite/classes/class-icegram-message-admin.php:1031
+#: lite/class-icegram.php:2909
+#: lite/classes/class-icegram-message-admin.php:1026
 msgid "Type"
 msgstr ""
 
-#: lite/class-icegram.php:2806
+#: lite/class-icegram.php:2913
 msgid "Display Rules Summary"
 msgstr ""
 
-#: lite/class-icegram.php:2811
+#: lite/class-icegram.php:2918
 msgid "Status"
 msgstr ""
 
-#. translators: 1: number of times to show, 2: time period for not showing the campaign
-#: lite/class-icegram.php:2967
+#: lite/class-icegram.php:3075
 #, php-format
 msgid "Show %1$s time(s) then do not show for %2$s"
 msgstr ""
 
-#. translators: %s is the time period for not showing the campaign after CTA is clicked
-#: lite/class-icegram.php:2984
+#: lite/class-icegram.php:3093
 #, php-format
 msgid "Once CTA is clicked, do NOT show this campaign again for %s"
 msgstr ""
 
-#: lite/class-icegram.php:3548
+#: lite/class-icegram.php:3657
 msgid "Boost WooCommerce Sales Using Icegram Engage"
 msgstr ""
 
-#: lite/class-icegram.php:3552
+#: lite/class-icegram.php:3661
 msgid "Avoid Intrusive Mobile Pop-Ups & Interstitials Penalty from Google…"
 msgstr ""
 
-#: lite/class-icegram.php:3556
+#: lite/class-icegram.php:3665
 msgid "Customize Icegram’s Engage Gallery Templates"
 msgstr ""
 
-#: lite/class-icegram.php:3560
+#: lite/class-icegram.php:3669
 msgid "Which metrics can be split tested with Icegram Engage?"
 msgstr ""
 
-#: lite/class-icegram.php:3564
+#: lite/class-icegram.php:3673
 msgid "How to Track Analytics in Icegram Engage"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:146
+#: lite/classes/class-icegram-campaign-admin.php:153
 msgid "Overview"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:153
+#: lite/classes/class-icegram-campaign-admin.php:160
 msgid "Content & Design"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:160
+#: lite/classes/class-icegram-campaign-admin.php:167
 msgid "Display Rules"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:173
+#: lite/classes/class-icegram-campaign-admin.php:180
 msgid "Publish"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:175
+#: lite/classes/class-icegram-campaign-admin.php:182
 msgid "Save Draft"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:179
+#: lite/classes/class-icegram-campaign-admin.php:186
 msgid "Update"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:181
+#: lite/classes/class-icegram-campaign-admin.php:188
 msgid "Switch to Draft"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:184
-#: lite/classes/class-icegram-campaign-admin.php:1179
-#: lite/gallery.php:900
-#: lite/gallery.php:990
+#: lite/classes/class-icegram-campaign-admin.php:191
+#: lite/classes/class-icegram-campaign-admin.php:1212
 msgid "Preview"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:186
+#: lite/classes/class-icegram-campaign-admin.php:193
 msgid "Load Display Rules"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:202
+#: lite/classes/class-icegram-campaign-admin.php:209
 msgid "Load display rules from"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:215
+#: lite/classes/class-icegram-campaign-admin.php:222
 msgid "Choose a campaign"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:218
+#: lite/classes/class-icegram-campaign-admin.php:225
 msgid "Select a campaign"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:235
+#: lite/classes/class-icegram-campaign-admin.php:242
 msgid "Done"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:238
+#: lite/classes/class-icegram-campaign-admin.php:245
 msgid "Cancel"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:347
-#: lite/classes/class-icegram-campaign-admin.php:893
+#: lite/classes/class-icegram-campaign-admin.php:354
+#: lite/classes/class-icegram-campaign-admin.php:900
 msgid "Remove from Campaign"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:360
-#: lite/classes/class-icegram-campaign-admin.php:498
+#: lite/classes/class-icegram-campaign-admin.php:367
+#: lite/classes/class-icegram-campaign-admin.php:505
 #: max/classes/class-ig-split-testing.php:371
 msgid "No messages yet. Use search / create bar above to add messages to this campaign."
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:372
+#: lite/classes/class-icegram-campaign-admin.php:379
 msgid "Search to add &hellip;"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:377
+#: lite/classes/class-icegram-campaign-admin.php:384
 msgid "Add a message"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:467
-#: lite/classes/class-icegram-campaign-admin.php:907
+#: lite/classes/class-icegram-campaign-admin.php:474
+#: lite/classes/class-icegram-campaign-admin.php:914
 msgid "Message name"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:469
-#: lite/classes/class-icegram-campaign-admin.php:909
+#: lite/classes/class-icegram-campaign-admin.php:476
+#: lite/classes/class-icegram-campaign-admin.php:916
 msgid "Give this message a name for your own reference"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:472
-#: lite/classes/class-icegram-campaign-admin.php:912
+#: lite/classes/class-icegram-campaign-admin.php:479
+#: lite/classes/class-icegram-campaign-admin.php:919
 msgid "Show After"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:477
-#: lite/classes/class-icegram-campaign-admin.php:921
+#: lite/classes/class-icegram-campaign-admin.php:484
+#: lite/classes/class-icegram-campaign-admin.php:928
 msgid " sec"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:539
+#: lite/classes/class-icegram-campaign-admin.php:546
 msgid "Where?"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:540
+#: lite/classes/class-icegram-campaign-admin.php:547
 msgid "Messages in this campaign will be shown when all these rules match..."
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:546
+#: lite/classes/class-icegram-campaign-admin.php:553
 msgid "Sitewide"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:551
+#: lite/classes/class-icegram-campaign-admin.php:558
 msgid "Select pages to exclude&hellip;"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:565
+#: lite/classes/class-icegram-campaign-admin.php:572
 msgid "Homepage"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:571
+#: lite/classes/class-icegram-campaign-admin.php:578
 msgid "Selected pages"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:576
+#: lite/classes/class-icegram-campaign-admin.php:583
 msgid "Select a page&hellip;"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:593
+#: lite/classes/class-icegram-campaign-admin.php:600
 msgid "Specific URLs on this site"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:616
+#: lite/classes/class-icegram-campaign-admin.php:623
 #: max/classes/class-ig-behavior-rules.php:63
-#: max/classes/class-ig-remote.php:142
-#: pro/classes/class-ig-behavior-triggers.php:274
+#: max/classes/class-ig-remote.php:149
+#: pro/classes/class-ig-behavior-triggers.php:280
 msgid " Add another"
 msgstr ""
 
 #. translators: shortcode for campaigns
-#: lite/classes/class-icegram-campaign-admin.php:627
+#: lite/classes/class-icegram-campaign-admin.php:634
 #, php-format
 msgid "Additionally you can insert %s wherever you want to run this campaign."
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:636
+#: lite/classes/class-icegram-campaign-admin.php:643
 msgid "When?"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:641
+#: lite/classes/class-icegram-campaign-admin.php:648
 msgid "Always"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:647
+#: lite/classes/class-icegram-campaign-admin.php:654
 msgid "Schedule"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:650
+#: lite/classes/class-icegram-campaign-admin.php:657
 msgid "From&hellip;"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:653
+#: lite/classes/class-icegram-campaign-admin.php:660
 msgid "To&hellip;"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:666
+#: lite/classes/class-icegram-campaign-admin.php:673
 msgid "Device?"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:669
+#: lite/classes/class-icegram-campaign-admin.php:676
 msgid "Mobile / Smartphones"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:673
+#: lite/classes/class-icegram-campaign-admin.php:680
 msgid "Tablet"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:677
+#: lite/classes/class-icegram-campaign-admin.php:684
 msgid "Desktop / Laptop"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:686
+#: lite/classes/class-icegram-campaign-admin.php:693
 msgid "Who?"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:691
+#: lite/classes/class-icegram-campaign-admin.php:698
 msgid "All users"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:697
+#: lite/classes/class-icegram-campaign-admin.php:704
 msgid "Logged in users only"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:710
+#: lite/classes/class-icegram-campaign-admin.php:717
 msgid "Select a user role&hellip;"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:726
+#: lite/classes/class-icegram-campaign-admin.php:733
 msgid "Not Logged in users"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:738
-#: pro/classes/class-ig-behavior-triggers.php:427
+#: lite/classes/class-icegram-campaign-admin.php:745
+#: pro/classes/class-ig-behavior-triggers.php:433
 msgid "Retargeting"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:743
+#: lite/classes/class-icegram-campaign-admin.php:750
 msgid "Once shown, do NOT show this campaign again for"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:760
+#: lite/classes/class-icegram-campaign-admin.php:767
 msgid "Once CTA is clicked, do NOT show this campaign again for"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:1175
-#: lite/classes/class-icegram-message-admin.php:1243
+#: lite/classes/class-icegram-campaign-admin.php:1208
+#: lite/classes/class-icegram-message-admin.php:1239
 msgid "Duplicate"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:1199
-#: lite/classes/class-icegram-campaign-admin.php:1212
+#: lite/classes/class-icegram-campaign-admin.php:1232
+#: lite/classes/class-icegram-campaign-admin.php:1245
 msgid "Current Session"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:1200
-#: lite/classes/class-icegram-campaign-admin.php:1211
+#: lite/classes/class-icegram-campaign-admin.php:1233
+#: lite/classes/class-icegram-campaign-admin.php:1244
 msgid "Never"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:1201
-#: lite/classes/class-icegram-campaign-admin.php:1213
+#: lite/classes/class-icegram-campaign-admin.php:1234
+#: lite/classes/class-icegram-campaign-admin.php:1246
 msgid "Today"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:1202
-#: lite/classes/class-icegram-campaign-admin.php:1214
+#: lite/classes/class-icegram-campaign-admin.php:1235
+#: lite/classes/class-icegram-campaign-admin.php:1247
 msgid "One week"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:1203
-#: lite/classes/class-icegram-campaign-admin.php:1215
+#: lite/classes/class-icegram-campaign-admin.php:1236
+#: lite/classes/class-icegram-campaign-admin.php:1248
 msgid "Two weeks"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:1204
-#: lite/classes/class-icegram-campaign-admin.php:1216
+#: lite/classes/class-icegram-campaign-admin.php:1237
+#: lite/classes/class-icegram-campaign-admin.php:1249
 msgid "One Month "
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:1205
-#: lite/classes/class-icegram-campaign-admin.php:1217
+#: lite/classes/class-icegram-campaign-admin.php:1238
+#: lite/classes/class-icegram-campaign-admin.php:1250
 msgid "Three Months "
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:1206
-#: lite/classes/class-icegram-campaign-admin.php:1218
+#: lite/classes/class-icegram-campaign-admin.php:1239
+#: lite/classes/class-icegram-campaign-admin.php:1251
 msgid "One year"
 msgstr ""
 
-#: lite/classes/class-icegram-campaign-admin.php:1207
-#: lite/classes/class-icegram-campaign-admin.php:1219
+#: lite/classes/class-icegram-campaign-admin.php:1240
+#: lite/classes/class-icegram-campaign-admin.php:1252
 msgid "Two Years"
 msgstr ""
 
@@ -922,606 +944,659 @@ msgstr ""
 msgid "Target Link"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:516
+#: lite/classes/class-icegram-message-admin.php:511
 msgid "Custom Code"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:517
+#: lite/classes/class-icegram-message-admin.php:512
 msgid "Add custom code for this message"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:521
+#: lite/classes/class-icegram-message-admin.php:516
 msgid "CSS"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:530
+#: lite/classes/class-icegram-message-admin.php:525
 msgid "JS"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:534
+#: lite/classes/class-icegram-message-admin.php:529
 msgid "Add Custom javaScript for this message here..."
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:544
+#: lite/classes/class-icegram-message-admin.php:539
 msgid "Fonts"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:549
-#: lite/classes/class-icegram-message-admin.php:553
-#: lite/classes/class-icegram-message-admin.php:1273
+#: lite/classes/class-icegram-message-admin.php:544
+#: lite/classes/class-icegram-message-admin.php:548
+#: lite/classes/class-icegram-message-admin.php:1269
 msgid "Font Family"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:551
-#: lite/classes/class-icegram-message-admin.php:1271
+#: lite/classes/class-icegram-message-admin.php:546
+#: lite/classes/class-icegram-message-admin.php:1267
 msgid "Font family"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:573
+#: lite/classes/class-icegram-message-admin.php:568
 msgid "Forms"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:578
+#: lite/classes/class-icegram-message-admin.php:573
 #: pro/classes/class-ig-countdown-timer.php:152
 msgid "Style"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:595
-#: lite/classes/class-icegram-message-admin.php:759
+#: lite/classes/class-icegram-message-admin.php:590
+#: lite/classes/class-icegram-message-admin.php:754
 #: pro/message-types/inline/main.php:185
 msgid "Position"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:605
-#: lite/classes/class-icegram-message-admin.php:608
+#: lite/classes/class-icegram-message-admin.php:600
+#: lite/classes/class-icegram-message-admin.php:603
 msgid "Left"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:628
-#: lite/classes/class-icegram-message-admin.php:631
+#: lite/classes/class-icegram-message-admin.php:623
+#: lite/classes/class-icegram-message-admin.php:626
 msgid "Right"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:644
-#: lite/classes/class-icegram-message-admin.php:647
-#: pro/classes/class-ig-behavior-triggers.php:113
+#: lite/classes/class-icegram-message-admin.php:639
+#: lite/classes/class-icegram-message-admin.php:642
+#: pro/classes/class-ig-behavior-triggers.php:119
 msgid "Bottom"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:664
-#: lite/classes/class-icegram-message-admin.php:666
-#: lite/gallery.php:419
+#: lite/classes/class-icegram-message-admin.php:659
+#: lite/classes/class-icegram-message-admin.php:661
 #: pro/message-types/inline/main.php:248
 msgid "Inline"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:675
-#: lite/classes/class-icegram-message-admin.php:715
+#: lite/classes/class-icegram-message-admin.php:670
+#: lite/classes/class-icegram-message-admin.php:710
 #: pro/classes/class-ig-countdown-timer.php:179
 msgid "Colors"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:676
-#: lite/classes/class-icegram-message-admin.php:701
-#: lite/classes/class-icegram-message-admin.php:707
+#: lite/classes/class-icegram-message-admin.php:671
+#: lite/classes/class-icegram-message-admin.php:696
+#: lite/classes/class-icegram-message-admin.php:702
 #: pro/classes/class-ig-countdown-timer.php:180
 #: pro/classes/class-ig-cta-actions.php:51
 msgid "Background"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:676
+#: lite/classes/class-icegram-message-admin.php:671
 #: pro/classes/class-ig-countdown-timer.php:180
 msgid "Background Color"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:677
+#: lite/classes/class-icegram-message-admin.php:672
 msgid "Labels"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:677
+#: lite/classes/class-icegram-message-admin.php:672
 #: pro/classes/class-ig-countdown-timer.php:181
 msgid "Text Color"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:700
+#: lite/classes/class-icegram-message-admin.php:695
 msgid "Body"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:702
-#: lite/classes/class-icegram-message-admin.php:708
+#: lite/classes/class-icegram-message-admin.php:697
+#: lite/classes/class-icegram-message-admin.php:703
 #: pro/classes/class-ig-countdown-timer.php:181
 #: pro/classes/class-ig-cta-actions.php:52
 msgid "Text"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:705
+#: lite/classes/class-icegram-message-admin.php:700
 msgid "Button"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:721
+#: lite/classes/class-icegram-message-admin.php:716
 msgid "Use theme's default colors"
 msgstr ""
 
 #. translators: %s: shortcode example
-#: lite/classes/class-icegram-message-admin.php:915
+#: lite/classes/class-icegram-message-admin.php:910
 #, php-format
 msgid "You may add <code>[%s]</code> where you want to show this message."
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1032
+#: lite/classes/class-icegram-message-admin.php:1027
 msgid "Theme"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1033
+#: lite/classes/class-icegram-message-admin.php:1028
 msgid "Thumbnail"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1185
+#: lite/classes/class-icegram-message-admin.php:1181
 msgid "Here Is A Method That Is Helping ____ To ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1186
+#: lite/classes/class-icegram-message-admin.php:1182
 msgid "__ Little Known Ways To ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1187
+#: lite/classes/class-icegram-message-admin.php:1183
 msgid "Get Rid Of ____ Once And For All"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1188
+#: lite/classes/class-icegram-message-admin.php:1184
 msgid "How To ____ So You Can ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1189
+#: lite/classes/class-icegram-message-admin.php:1185
 msgid "They Didn't Think I Could ____, But I Did"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1190
+#: lite/classes/class-icegram-message-admin.php:1186
 msgid "How ____ Made Me ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1191
+#: lite/classes/class-icegram-message-admin.php:1187
 msgid "Are You ____ ?"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1192
+#: lite/classes/class-icegram-message-admin.php:1188
 msgid "Warning: ____ !"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1193
+#: lite/classes/class-icegram-message-admin.php:1189
 msgid "Do You Make These Mistakes With ____ ?"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1194
+#: lite/classes/class-icegram-message-admin.php:1190
 msgid "7 Ways To ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1195
+#: lite/classes/class-icegram-message-admin.php:1191
 msgid "If You're ____, You Can ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1196
+#: lite/classes/class-icegram-message-admin.php:1192
 msgid "Turn your ____ into a ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1197
+#: lite/classes/class-icegram-message-admin.php:1193
 msgid "Want To Be A ____?"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1198
+#: lite/classes/class-icegram-message-admin.php:1194
 msgid "The Ugly Truth About Your Beautiful ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1199
+#: lite/classes/class-icegram-message-admin.php:1195
 msgid "The Secret to ____ Is Simply ____!"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1200
+#: lite/classes/class-icegram-message-admin.php:1196
 msgid "The Quickest Way I Know To ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1201
+#: lite/classes/class-icegram-message-admin.php:1197
 msgid "The Lazy Man's Way To ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1202
+#: lite/classes/class-icegram-message-admin.php:1198
 msgid "The Amazing Story Of ____ That Requires So Little Of ____ You Could ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1203
+#: lite/classes/class-icegram-message-admin.php:1199
 msgid "The Amazing Secret Of The ____ Genius Who Is Afraid Of ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1204
+#: lite/classes/class-icegram-message-admin.php:1200
 msgid "The 10 Wackiest Ideas That ____... And How You Can Too!"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1205
+#: lite/classes/class-icegram-message-admin.php:1201
 msgid "The Inside Secrets To ____ With Crazy, Outlandish And Outrageous ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1206
+#: lite/classes/class-icegram-message-admin.php:1202
 msgid "____ Like A ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1207
+#: lite/classes/class-icegram-message-admin.php:1203
 msgid "Remember When You Could Have ____, And You Didn't?"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1208
+#: lite/classes/class-icegram-message-admin.php:1204
 msgid "Is The ____ Worth $x To You?"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1209
+#: lite/classes/class-icegram-message-admin.php:1205
 msgid "Increase your ____, reduce ____, maintain ____ and ____ with ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1210
+#: lite/classes/class-icegram-message-admin.php:1206
 msgid "If You Can ____ You Can ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1211
+#: lite/classes/class-icegram-message-admin.php:1207
 msgid "I Discovered How To ____... Now I'm Revealing My Secret"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1212
+#: lite/classes/class-icegram-message-admin.php:1208
 msgid "How To Turn Your ____ Into The Most ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1213
+#: lite/classes/class-icegram-message-admin.php:1209
 msgid "How To Take The Headache Out Of ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1214
+#: lite/classes/class-icegram-message-admin.php:1210
 msgid "How To ____ ... Legally"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1215
+#: lite/classes/class-icegram-message-admin.php:1211
 msgid "How To ____ That ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1216
+#: lite/classes/class-icegram-message-admin.php:1212
 msgid "How To Discover The ____ That Lies Hidden In Your ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1217
+#: lite/classes/class-icegram-message-admin.php:1213
 msgid "How To ____ Even When Your Not ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1218
+#: lite/classes/class-icegram-message-admin.php:1214
 msgid "____ With No ____!"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1219
+#: lite/classes/class-icegram-message-admin.php:1215
 msgid "Greatest Goldmine of ____ Ever Jammed Into One Big ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1220
+#: lite/classes/class-icegram-message-admin.php:1216
 msgid "Free ____ Tells How To Get Better ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1221
+#: lite/classes/class-icegram-message-admin.php:1217
 msgid "FREE ____ Worth $____ for the first 100 People to take Advantage of this Offer"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1222
+#: lite/classes/class-icegram-message-admin.php:1218
 msgid "Don't Try This With Any Other ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1223
+#: lite/classes/class-icegram-message-admin.php:1219
 msgid "Do You Honestly Want To ____?"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1224
+#: lite/classes/class-icegram-message-admin.php:1220
 msgid "Discover The Magic ____ That Will Bring You ____ & ____!"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1225
+#: lite/classes/class-icegram-message-admin.php:1221
 msgid "____ Man Reveals A Short-Cut To ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1226
+#: lite/classes/class-icegram-message-admin.php:1222
 msgid "Confessions Of A ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1227
+#: lite/classes/class-icegram-message-admin.php:1223
 msgid "Are You Ready To ____?"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1228
+#: lite/classes/class-icegram-message-admin.php:1224
 msgid "An Open Letter To Everyone Who ____ More Than ____ Per ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1229
+#: lite/classes/class-icegram-message-admin.php:1225
 msgid "An Amazing ____ You Can Carry In Your ____"
 msgstr ""
 
-#: lite/classes/class-icegram-message-admin.php:1230
+#: lite/classes/class-icegram-message-admin.php:1226
 msgid "21 Secret ____ that will ____... NOW!"
 msgstr ""
 
-#. translators: %s: Offer text
-#: lite/classes/class-icegram-pricing.php:361
-#, php-format
-msgid "Congratulations! You just unlocked %s on Icegram Engage Premium!"
+#: lite/classes/class-icegram-pricing.php:811
+msgid "Grow your digital tribe with Icegram Engage"
 msgstr ""
 
-#. translators: %s: Offer text
-#: lite/classes/class-icegram-pricing.php:361
-msgid "25% off"
+#: lite/classes/class-icegram-pricing.php:812
+msgid "Turn more visitors into subscribers and customers with dynamic popups, smart targeting, personalized messages, and powerful conversion tools — all without coding."
 msgstr ""
 
-#: lite/classes/class-icegram-pricing.php:366
-msgid "⏰ Limited time offer"
+#: lite/classes/class-icegram-pricing.php:818
+msgid "20,000+"
 msgstr ""
 
-#: lite/classes/class-icegram-pricing.php:370
-#: lite/classes/class-icegram-pricing.php:420
-msgid "Pro"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:371
-msgid "1 site (Annual)"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:373
-msgid "$129"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:374
-msgid "$97"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:378
-#: lite/classes/class-icegram-pricing.php:391
-msgid "Buy Now"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:382
-msgid "Best Seller"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:383
-#: lite/classes/class-icegram-pricing.php:423
-msgid "Max"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:384
-msgid "3 sites (Annual)"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:386
-msgid "$229"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:387
-msgid "$172"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:395
-msgid " * Renew at same discounted price"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:401
-msgid "Great tool to get attention!"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:403
-msgid "This tool is helping us keep our organization alive and well in the Covid 19 pandemic. Thanks for making it so easy for us to spread the word to our members. Plus it is easy to use and the free themes are fun to help fit our messages as we need them."
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:404
-msgid " - Mimdoc"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:409
-msgid " More powerful features with Icegram Engage premium plans!"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:414
-msgid "Features"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:417
-msgid "Free"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:430
-msgid "Plan Highlights"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:433
-msgid "Unlimited Campaigns, Unlimited Impressions and Unlimited Pageviews"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:436
-msgid "Everything in Free + Exit intent targeting, Countdown timer"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:439
-msgid "Everything in Pro + A/B split testing, Geographical targeting, Animation"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:444
-msgid "Popups"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:458
-msgid "Header/Footer (Action Bars)"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:472
-msgid "Messengers (Slide-ins)"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:486
-msgid "Toasts"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:500
-msgid "Basic targeting rules"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:514
-msgid "Simple design themes"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:528
-msgid "Elegant design templates gallery"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:542
-msgid "100+ high converting themes"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:556
-msgid "Exit Intent targeting"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:570
-msgid "User behavior targeting"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:584
-msgid "Inline message"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:598
-#: lite/gallery.php:427
-#: pro/message-types/badge/main.php:48
-msgid "Badges"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:612
-#: pro/message-types/sticky/main.php:48
-msgid "Stickies"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:626
-#: pro/message-types/ribbon/main.php:49
-msgid "Ribbons"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:640
-msgid "Top 5 message stats"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:654
-msgid "Top 5 campaign stats"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:668
-msgid "Impression v/s Conversion report"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:682
-#: pro/classes/class-ig-countdown-timer.php:38
-#: pro/classes/class-ig-countdown-timer.php:148
-msgid "Countdown Timer"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:696
-msgid "After CTA Click Control"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:710
-msgid "Premium themes"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:724
-msgid "A/B Split Testing"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:738
-msgid "Geographical Targeting"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:752
-msgid "Show / Hide Animation Effects"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:766
-msgid "Overlay (Full-screen Popups)"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:780
-#: lite/gallery.php:467
-#: max/message-types/sidebar/main.php:46
-msgid "Sidebar"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:794
-msgid "Interstitial"
-msgstr ""
-
-#: lite/classes/class-icegram-pricing.php:808
-#: lite/gallery.php:459
-#: max/message-types/tab/main.php:48
-msgid "Tab"
+#: lite/classes/class-icegram-pricing.php:819
+msgid "ACTIVE INSTALLS"
 msgstr ""
 
 #: lite/classes/class-icegram-pricing.php:822
-msgid "Remote (Show Campaigns on Non- WordPress Sites)"
+msgid "4.7★"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:823
+msgid "WORDPRESS RATING"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:826
+msgid "$8.25/mo"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:827
+msgid "MAX BILLED YEARLY"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:830
+msgid "30 days"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:831
+msgid "MONEY-BACK"
 msgstr ""
 
 #: lite/classes/class-icegram-pricing.php:839
-msgid "WordPress Forum"
+msgid "More power. Less guesswork."
 msgstr ""
 
-#: lite/classes/class-icegram-pricing.php:842
-msgid "Premium Support (Email)"
+#: lite/classes/class-icegram-pricing.php:840
+msgid "Switch or cancel anytime."
 msgstr ""
 
-#: lite/classes/class-icegram-pricing.php:845
+#: lite/classes/class-icegram-pricing.php:846
+msgid "For Stores, Agencies &amp; Growing Teams"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:847
+#: lite/classes/class-icegram-pricing.php:892
+msgid "Max"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:848
+msgid "For businesses that want smarter targeting and higher conversions."
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:852
+msgid "$"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:853
+msgid "99"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:855
+msgid "per year &nbsp;—&nbsp; about $8 per month"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:856
+msgid "Get Max"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:861
+msgid "Advanced targeting, deeper insights, and design freedom that runs without you."
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:863
+msgid "Multiple campaign types & popup designs"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:864
+msgid "Page-level & device targeting"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:865
+msgid "Content lockers"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:866
+msgid "Visitor behavior-based targeting"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:867
+msgid "Advanced campaign display rules"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:868
+msgid "Lead capture & email form integrations"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:869
+msgid "Scroll, time-delay & inactivity triggers"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:870
+msgid "Campaigns on third-party sites"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:871
+msgid "Specific page targeting"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:872
 msgid "VIP Support (Email + Facebook)"
 msgstr ""
 
-#: lite/classes/class-icegram-pricing.php:850
-msgid "Pricing"
+#: lite/classes/class-icegram-pricing.php:883
+msgid "What you can do with each plan"
 msgstr ""
 
-#: lite/classes/class-icegram-pricing.php:857
-msgid "Buy Pro"
+#: lite/classes/class-icegram-pricing.php:884
+msgid "Every feature here is built to turn more visitors into subscribers and customers."
 msgstr ""
 
-#: lite/classes/class-icegram-pricing.php:862
-msgid "Buy Max"
+#: lite/classes/class-icegram-pricing.php:890
+msgid "Feature"
 msgstr ""
 
-#: lite/classes/class-icegram-pricing.php:874
-msgid "Best lead capture have ever seen"
+#: lite/classes/class-icegram-pricing.php:891
+msgid "Free"
 msgstr ""
 
-#: lite/classes/class-icegram-pricing.php:877
+#: lite/classes/class-icegram-pricing.php:897
+msgid "Popup & message formats"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:898
+msgid "Popups, header/footer bars, messengers and toasts"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:906
+msgid "Design themes"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:907
+msgid "Ready-made templates for every campaign style"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:909
+msgid "Simple"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:910
+msgid "100+ Elegant + Premium"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:915
+msgid "Targeting rules"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:916
+msgid "Decide who sees a campaign, and when"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:918
+msgid "Basic"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:919
+msgid "Exit intent, behavior & geographic"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:924
+#: lite/upsale-popup.php:429
+msgid "A/B split testing"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:925
+msgid "Find the version that actually converts"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:933
+msgid "Countdown timer & after-CTA control"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:934
+msgid "Add urgency, then decide what happens after a click"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:942
+msgid "Reports &amp; analytics"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:943
+msgid "Impression vs. conversion reports plus top 5 ig-stats"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:959
+msgid "Used by people who rely on email for growth"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:960
+msgid "Real feedback from active users on WordPress.org"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:975
+msgid "This tool is helping us keep our organization alive and well in the Covid 19 pandemic. Thanks for making it so easy for us to spread the word to our members. Plus it is easy to use and the free themes are fun to help fit our messages as we need them."
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:977
+msgid "M"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:979
+msgid "Mimdoc"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:992
 msgid "This is the best lead capture I’ve ever seen. After try a lot of different plugins I finally found a product that is made with Internet Marketing in mind. You can create different campaigns and test what type of lead capture is the best for a particular offer. I’m about to change every WP site I build to use your solutions. Great job guys!"
 msgstr ""
 
-#: lite/classes/class-icegram-pricing.php:878
-msgid " - SuperDivulga"
+#: lite/classes/class-icegram-pricing.php:994
+msgid "SD"
 msgstr ""
 
-#: lite/classes/class-icegram-pricing.php:883
-msgid "Great Compliment to ANY site"
+#: lite/classes/class-icegram-pricing.php:996
+msgid "SuperDivulga"
 msgstr ""
 
-#: lite/classes/class-icegram-pricing.php:886
+#: lite/classes/class-icegram-pricing.php:1009
 msgid "I found this plug-in as a result of using Email Subscribers & Newsletters. It’s a great add-on to this plug-in. Fairly easy to use, with options to change and implement on your site in almost every way. I’m glad I found it and even more happy to be using it. Highly recommended."
 msgstr ""
 
-#: lite/classes/class-icegram-pricing.php:887
-msgid "- Chris Richard"
+#: lite/classes/class-icegram-pricing.php:1011
+msgid "CR"
 msgstr ""
 
-#: lite/classes/class-icegram-pricing.php:893
-msgid "Hours left to grab this deal!"
+#: lite/classes/class-icegram-pricing.php:1013
+msgid "Chris Richard"
 msgstr ""
 
-#: lite/classes/class-icegram-pricing.php:894
-msgid "Don’t miss your growth opportunity: Unlock the full potential of your website visitors with Icegram Engage, transforming them into valuable customers and maximizing your success."
+#: lite/classes/class-icegram-pricing.php:1037
+msgid "30-day money-back guarantee"
 msgstr ""
 
-#: lite/classes/class-icegram-pricing.php:896
-msgid "SELECT A PLAN NOW"
+#: lite/classes/class-icegram-pricing.php:1038
+msgid "Not happy in the first 30 days? We refund you in full — no forms, no questions, no waiting. You take zero risk upgrading today."
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1048
+msgid "Your popups can do more, and we make that easy."
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1054
+msgid "Convert visitors instead of losing them to bounce"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1058
+msgid "Stop guessing — target by behavior, geography and intent"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1064
+msgid "Test what works with real A/B and conversion data"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1068
+msgid "Bring visitors back with countdown urgency and smart timing"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1074
+msgid "Start converting visitors"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1083
+msgid "Help & support"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1090
+msgid "Reach us out for any queries"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1092
+msgid "Have questions for us, email us and our team of experts will get back to you within 24 hours"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1095
+msgid "Email us"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1107
+msgid "FAQ"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1109
+msgid "Find solutions to your queries"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1116
+msgid "Messages look broken / formatting is weird…"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1125
+msgid "This is most likely due to CSS conflicts with the current theme. We suggest using simple formatting for messages. You can also write custom CSS in your theme to fix any problems."
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1132
+msgid "Extra Line Breaks / Paragraphs in messages…"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1141
+msgid "Go to HTML mode in content editor and pull your custom HTML code all together in one line. Don’t leave blank lines between two tags. That should fix it."
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1157
+msgid "You can use custom CSS/JS inline in your message HTML. You can also use your theme’s custom JS / CSS feature to add your changes."
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1164
+msgid "Optin Forms / Mailing service integration…"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1173
+msgid "You can embed any opt-in / subscription form to your Icegram Engage messages using HTML code. You may even use a shortcode if you are using a WP plugin from your newsletter/lead capture service. Use the “Embed Form” button above the text editor to paste in HTML code from your mailing list service and let Icegram Engage automatically “clean it up” for usage in Icegram Engage messages."
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1180
+msgid "Preview does not work / not refreshing…"
+msgstr ""
+
+#: lite/classes/class-icegram-pricing.php:1189
+msgid "Doing a browser refresh while previewing will not show your most recent changes. Click the ‘Preview’ button to see a preview with your latest changes."
 msgstr ""
 
 #: lite/classes/feedback.php:133
@@ -1556,253 +1631,6 @@ msgstr ""
 #: plus/classes/class-ig-analytics.php:60
 #: plus/classes/class-ig-analytics.php:61
 msgid "Statistics"
-msgstr ""
-
-#: lite/gallery.php:403
-msgid "Toast"
-msgstr ""
-
-#: lite/gallery.php:435
-#: max/message-types/overlay/main.php:48
-msgid "Overlay"
-msgstr ""
-
-#: lite/gallery.php:443
-msgid "Sticky"
-msgstr ""
-
-#: lite/gallery.php:451
-msgid "Ribbon"
-msgstr ""
-
-#: lite/gallery.php:478
-msgid "Grow audience"
-msgstr ""
-
-#: lite/gallery.php:479
-msgid "Build your lists with newsletter subscription opt-ins"
-msgstr ""
-
-#: lite/gallery.php:486
-msgid "Guide visitors"
-msgstr ""
-
-#: lite/gallery.php:487
-msgid "Call to actions to nudge people to visit a page or link"
-msgstr ""
-
-#: lite/gallery.php:493
-msgid "Giveaway downloadable resources"
-msgstr ""
-
-#: lite/gallery.php:494
-msgid "Have a lead magnet? Deliver it when people sign up to your list"
-msgstr ""
-
-#: lite/gallery.php:500
-msgid "Make announcements"
-msgstr ""
-
-#: lite/gallery.php:501
-msgid "Show important information or news to visitors"
-msgstr ""
-
-#: lite/gallery.php:507
-msgid "Grow revenue"
-msgstr ""
-
-#: lite/gallery.php:508
-msgid "Make special offers, show coupons and reduce cart abandonment"
-msgstr ""
-
-#: lite/gallery.php:514
-msgid "Get inbound leads"
-msgstr ""
-
-#: lite/gallery.php:515
-msgid "Show phone call back, text SMS or mail contact information easily"
-msgstr ""
-
-#: lite/gallery.php:521
-msgid "Increase social media followers"
-msgstr ""
-
-#: lite/gallery.php:522
-msgid "Show elegant social media icons to gain followers"
-msgstr ""
-
-#: lite/gallery.php:528
-msgid "Collect feedback"
-msgstr ""
-
-#: lite/gallery.php:529
-msgid "Run a mini survey with Yes/No campaign and drive people to act"
-msgstr ""
-
-#: lite/gallery.php:535
-msgid "Build your own"
-msgstr ""
-
-#: lite/gallery.php:536
-msgid "Start with a blank template and customize it your way"
-msgstr ""
-
-#: lite/gallery.php:546
-msgid "Lock your content"
-msgstr ""
-
-#: lite/gallery.php:573
-msgid "Goal for this campaign"
-msgstr ""
-
-#: lite/gallery.php:575
-msgid "What should this campaign help you achieve? Please select a primary goal or more"
-msgstr ""
-
-#: lite/gallery.php:615
-#: lite/gallery.php:674
-msgid "Continue →"
-msgstr ""
-
-#: lite/gallery.php:627
-msgid "Message placement"
-msgstr ""
-
-#: lite/gallery.php:629
-msgid "What message types would you like to use in this campaign? Select all that you like - or just continue without selecting if you’re not sure."
-msgstr ""
-
-#: lite/gallery.php:693
-msgid "Start your trial today!"
-msgstr ""
-
-#. translators: %s: Template name in HTML <strong> tag
-#: lite/gallery.php:697
-#, php-format
-msgid "Get 14 days trial and try %s premium Icegram template for free: No obligation!"
-msgstr ""
-
-#: lite/gallery.php:699
-msgid "Sign up for free trial, pick a template and click on unlock"
-msgstr ""
-
-#: lite/gallery.php:711
-msgid "Choose a template"
-msgstr ""
-
-#: lite/gallery.php:739
-msgid "Skip Trial"
-msgstr ""
-
-#: lite/gallery.php:741
-msgid "Unlock this template →"
-msgstr ""
-
-#: lite/gallery.php:766
-msgid "Choose a design"
-msgstr ""
-
-#: lite/gallery.php:766
-msgid "Icegram Engage design templates"
-msgstr ""
-
-#: lite/gallery.php:775
-msgid "Here's some gallery templates filtered out for you. Simply "
-msgstr ""
-
-#. translators: %1$s: "your goals", %2$s: "message type"
-#: lite/gallery.php:779
-#, php-format
-msgid "Filter out the templates based on %1$s and %2$s and then simply"
-msgstr ""
-
-#: lite/gallery.php:780
-msgid "your goals"
-msgstr ""
-
-#: lite/gallery.php:781
-msgid "message type"
-msgstr ""
-
-#. translators: %s: "Use This" link text
-#: lite/gallery.php:786
-#, php-format
-msgid " click to %s and the campaign will automatically appear in your Icegram Engage dashboard. No coding or special skills required."
-msgstr ""
-
-#: lite/gallery.php:787
-#: lite/gallery.php:933
-msgid "Use This"
-msgstr ""
-
-#: lite/gallery.php:853
-msgid "Any campaign"
-msgstr ""
-
-#: lite/gallery.php:869
-msgid "Filter Templates"
-msgstr ""
-
-#: lite/gallery.php:872
-msgid "Show All"
-msgstr ""
-
-#. translators: %s: Template ID
-#: lite/gallery.php:903
-#, php-format
-msgid "By %s"
-msgstr ""
-
-#: lite/gallery.php:930
-msgid "Close"
-msgstr ""
-
-#: lite/gallery.php:931
-msgctxt "Button label for a theme"
-msgid "Previous"
-msgstr ""
-
-#: lite/gallery.php:932
-msgctxt "Button label for a theme"
-msgid "Next"
-msgstr ""
-
-#: lite/gallery.php:936
-msgid "Get The Max Plan"
-msgstr ""
-
-#: lite/gallery.php:938
-msgid "Get The Pro Plan"
-msgstr ""
-
-#. translators: %s: Plugin author name
-#: lite/gallery.php:948
-#, php-format
-msgid "- By %s"
-msgstr ""
-
-#: lite/gallery.php:967
-msgid "Would you like to personalize this template to fit your brand?"
-msgstr ""
-
-#: lite/gallery.php:969
-msgid "Personalize It Now"
-msgstr ""
-
-#: lite/gallery.php:977
-msgid "This template is available in the 'Max Plan'"
-msgstr ""
-
-#: lite/gallery.php:979
-msgid "This template is available in the 'Pro Plan'"
-msgstr ""
-
-#: lite/gallery.php:983
-msgid "Collapse Sidebar"
-msgstr ""
-
-#: lite/gallery.php:985
-msgid "Collapse"
 msgstr ""
 
 #: lite/ig-dashboard.php:39
@@ -1931,6 +1759,90 @@ msgstr ""
 msgid "Enable Tracking Usage - Help us to improve Icegram by opting in to share non-sensitive plugin usage data."
 msgstr ""
 
+#: lite/upsale-popup.php:380
+msgid "10000+ businesses"
+msgstr ""
+
+#: lite/upsale-popup.php:380
+msgid "use Icegram Engage to capture more leads, grow their audience, and increase conversions."
+msgstr ""
+
+#: lite/upsale-popup.php:388
+msgid "Premium feature"
+msgstr ""
+
+#: lite/upsale-popup.php:389
+msgid "You just found a Max feature &#x2728;"
+msgstr ""
+
+#: lite/upsale-popup.php:390
+msgid "Show the right popup to the right visitor. Get advanced targeting, exit-intent campaigns, more display rules, and powerful conversion tools to grow your leads and sales."
+msgstr ""
+
+#: lite/upsale-popup.php:394
+msgid "BEST VALUE"
+msgstr ""
+
+#: lite/upsale-popup.php:398
+msgid "Max • Full Access"
+msgstr ""
+
+#: lite/upsale-popup.php:400
+msgid "$229"
+msgstr ""
+
+#: lite/upsale-popup.php:401
+msgid "$99"
+msgstr ""
+
+#: lite/upsale-popup.php:402
+msgid "/ year"
+msgstr ""
+
+#: lite/upsale-popup.php:405
+msgid "Save 57%"
+msgstr ""
+
+#: lite/upsale-popup.php:413
+msgid "Launch pricing is locked in for the life of your subscription."
+msgstr ""
+
+#: lite/upsale-popup.php:425
+msgid "Exit-intent & behavior targeting"
+msgstr ""
+
+#: lite/upsale-popup.php:425
+msgid "reach visitors at the right moment."
+msgstr ""
+
+#: lite/upsale-popup.php:429
+msgid "see which version actually converts. Exit intent & user behaviou targeting"
+msgstr ""
+
+#: lite/upsale-popup.php:433
+msgid "Detailed reports & analytics"
+msgstr ""
+
+#: lite/upsale-popup.php:433
+msgid "see what works and improve every campaign."
+msgstr ""
+
+#: lite/upsale-popup.php:437
+msgid "100+ high-converting templates"
+msgstr ""
+
+#: lite/upsale-popup.php:437
+msgid "Badges, stickies, ribbons, inline messages & more to grab attention."
+msgstr ""
+
+#: lite/upsale-popup.php:441
+msgid "Trusted by 20,000+ sites using Icegram Max"
+msgstr ""
+
+#: lite/upsale-popup.php:447
+msgid "Upgrade to Max - $99/year"
+msgstr ""
+
 #: max/classes/class-ig-animations-pack.php:51
 msgid "CTA"
 msgstr ""
@@ -1943,7 +1855,7 @@ msgstr ""
 msgid "After the visitor came from"
 msgstr ""
 
-#: max/classes/class-ig-remote.php:124
+#: max/classes/class-ig-remote.php:131
 msgid "Specific URLs from other sites"
 msgstr ""
 
@@ -2071,6 +1983,10 @@ msgstr ""
 msgid "User must wait till countdown finishes, and click \"Continue\" to proceed"
 msgstr ""
 
+#: max/message-types/overlay/main.php:48
+msgid "Overlay"
+msgstr ""
+
 #: max/message-types/overlay/main.php:50
 msgid "Capture complete attention with elegant full screen messages. Overlays show on top of page content and block it until closed. Yet they work extremely well."
 msgstr ""
@@ -2083,8 +1999,16 @@ msgstr ""
 msgid " Welcome Overlay - Will appear as soon as the visitor lands on the page"
 msgstr ""
 
+#: max/message-types/sidebar/main.php:46
+msgid "Sidebar"
+msgstr ""
+
 #: max/message-types/sidebar/main.php:48
 msgid "Sliding sidebar panels on left or right of a page make clever use of screen space, catch a new design trend and give you ample room for message content. Proven to convert."
+msgstr ""
+
+#: max/message-types/tab/main.php:48
+msgid "Tab"
 msgstr ""
 
 #: max/message-types/tab/main.php:50
@@ -2096,11 +2020,11 @@ msgid "Reports"
 msgstr ""
 
 #: plus/classes/class-ig-analytics.php:79
-msgid "<div class='ig_analytics_admin_notice ig_analytics_is-dismissible'>"
+msgid "<div class='ig_analytics_admin_notice ig_analytics_is-dismissible'></div>"
 msgstr ""
 
 #: plus/classes/class-ig-analytics.php:120
-#: plus/classes/class-ig-analytics.php:520
+#: plus/classes/class-ig-analytics.php:556
 msgid "No analytics data available."
 msgstr ""
 
@@ -2112,183 +2036,183 @@ msgstr ""
 msgid "Reset Analytics Data"
 msgstr ""
 
-#: plus/classes/class-ig-analytics.php:707
-#: plus/classes/class-ig-analytics.php:716
+#: plus/classes/class-ig-analytics.php:739
+#: plus/classes/class-ig-analytics.php:748
 msgid "Quick Stats"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:25
+#: pro/classes/class-ig-behavior-triggers.php:94
 msgid "Time On Page"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:26
+#: pro/classes/class-ig-behavior-triggers.php:95
 msgid "Time On Site"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:27
+#: pro/classes/class-ig-behavior-triggers.php:96
 msgid "Exit Intent"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:28
+#: pro/classes/class-ig-behavior-triggers.php:97
 msgid "User Inactivity"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:29
+#: pro/classes/class-ig-behavior-triggers.php:98
 msgid "Scroll Position"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:30
+#: pro/classes/class-ig-behavior-triggers.php:99
 msgid "Using JavaScript"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:34
+#: pro/classes/class-ig-behavior-triggers.php:103
 msgid "Button Click"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:35
+#: pro/classes/class-ig-behavior-triggers.php:104
 msgid "Time Delay"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:36
+#: pro/classes/class-ig-behavior-triggers.php:105
 msgid "Another Message"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:109
+#: pro/classes/class-ig-behavior-triggers.php:115
 msgid "On Click"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:112
+#: pro/classes/class-ig-behavior-triggers.php:118
 msgid "Middle"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:121
+#: pro/classes/class-ig-behavior-triggers.php:127
 msgid "Show Trigger"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:134
+#: pro/classes/class-ig-behavior-triggers.php:140
 msgid "seconds after page is loaded"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:135
+#: pro/classes/class-ig-behavior-triggers.php:141
 msgid "seconds after user arrives on site, and thereafter"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:138
+#: pro/classes/class-ig-behavior-triggers.php:144
 #, php-format
 msgid "For link, use <code class=\"select-all\">%s</code>"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:142
+#: pro/classes/class-ig-behavior-triggers.php:148
 #, php-format
 msgid "For button, use <code class=\"select-all\">%s</code>"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:146
+#: pro/classes/class-ig-behavior-triggers.php:152
 msgid "  User is about to leave the page"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:147
+#: pro/classes/class-ig-behavior-triggers.php:153
 msgid "  After "
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:147
+#: pro/classes/class-ig-behavior-triggers.php:153
 msgid "seconds of inactivity"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:148
+#: pro/classes/class-ig-behavior-triggers.php:154
 #, php-format
 msgid "Use <code>%s</code>"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:149
+#: pro/classes/class-ig-behavior-triggers.php:155
 msgid "user scrolls to"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:165
+#: pro/classes/class-ig-behavior-triggers.php:171
 msgid "Hide Trigger"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:176
+#: pro/classes/class-ig-behavior-triggers.php:182
 msgid "User clicks close / call to action"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:177
+#: pro/classes/class-ig-behavior-triggers.php:183
 msgid "seconds after this message is shown"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:180
+#: pro/classes/class-ig-behavior-triggers.php:186
 msgid "of same type"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:181
+#: pro/classes/class-ig-behavior-triggers.php:187
 msgid "of any type"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:182
+#: pro/classes/class-ig-behavior-triggers.php:188
 msgid "is shown"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:256
+#: pro/classes/class-ig-behavior-triggers.php:262
 msgid "Do not show on these URLs"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:314
+#: pro/classes/class-ig-behavior-triggers.php:320
 msgid "Selected Post Types"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:320
+#: pro/classes/class-ig-behavior-triggers.php:326
 msgid "Select post type to include"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:391
+#: pro/classes/class-ig-behavior-triggers.php:397
 msgid "After visitor has viewed"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:391
+#: pro/classes/class-ig-behavior-triggers.php:397
 msgid "pages in a session"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:420
+#: pro/classes/class-ig-behavior-triggers.php:426
 msgid "once"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:421
+#: pro/classes/class-ig-behavior-triggers.php:427
 msgid "twice"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:422
+#: pro/classes/class-ig-behavior-triggers.php:428
 msgid "thrice"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:423
+#: pro/classes/class-ig-behavior-triggers.php:429
 msgid "5 times"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:424
+#: pro/classes/class-ig-behavior-triggers.php:430
 msgid "10 times"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:431
+#: pro/classes/class-ig-behavior-triggers.php:437
 msgid " Show "
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:439
+#: pro/classes/class-ig-behavior-triggers.php:445
 msgid " then do NOT show for "
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:494
+#: pro/classes/class-ig-behavior-triggers.php:500
 msgid "Show between this time "
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:496
+#: pro/classes/class-ig-behavior-triggers.php:502
 msgid "to"
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:504
+#: pro/classes/class-ig-behavior-triggers.php:510
 msgid "Show on these days of the week "
 msgstr ""
 
-#: pro/classes/class-ig-behavior-triggers.php:521
+#: pro/classes/class-ig-behavior-triggers.php:527
 msgid "If you don't select any specific day(s), the campaign will show throughout the week"
 msgstr ""
 
@@ -2299,6 +2223,11 @@ msgstr ""
 #: pro/classes/class-ig-content-locker.php:47
 #, php-format
 msgid "Add <code>[%s]</code> shortcode where you want to show this message."
+msgstr ""
+
+#: pro/classes/class-ig-countdown-timer.php:38
+#: pro/classes/class-ig-countdown-timer.php:148
+msgid "Countdown Timer"
 msgstr ""
 
 #: pro/classes/class-ig-countdown-timer.php:43
@@ -2421,8 +2350,12 @@ msgstr ""
 msgid "Select a message &hellip;"
 msgstr ""
 
-#: pro/classes/class-ig-cta-actions.php:311
+#: pro/classes/class-ig-cta-actions.php:313
 msgid "Submission successful"
+msgstr ""
+
+#: pro/message-types/badge/main.php:48
+msgid "Badges"
 msgstr ""
 
 #: pro/message-types/badge/main.php:50
@@ -2466,8 +2399,16 @@ msgstr ""
 msgid "Inline messages feel part of your content and can be shown in header, footer or within page content. With a shortcode you can place them wherever you want. This increases conversion because messages don't feel like advertisements."
 msgstr ""
 
+#: pro/message-types/ribbon/main.php:49
+msgid "Ribbons"
+msgstr ""
+
 #: pro/message-types/ribbon/main.php:51
 msgid "Add an air of celebration and community with ribbons. Show a small message in style!"
+msgstr ""
+
+#: pro/message-types/sticky/main.php:48
+msgid "Stickies"
 msgstr ""
 
 #: pro/message-types/sticky/main.php:50

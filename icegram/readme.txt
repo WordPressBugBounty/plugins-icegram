@@ -5,7 +5,7 @@ Tags: popup, popups, optin, lead generation, popup builder
 Requires at least: 3.9
 Tested up to: 7.1
 Requires PHP: 7.1
-Stable tag: 3.1.52
+Stable tag: 3.1.53
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -192,6 +192,9 @@ Visit our [Icegram Engage Knowledge Base](https://www.google.com/search?q=https:
 
 == Changelog ==
 
+= 3.1.53 (17.12.2026) =
+* Improvement: Removed unused template gallery data from autoloaded options
+
 = 3.1.52 (08.12.2026) =
 * Improvement: Improved gallery data loading and caching for better performance and reliability.
 
@@ -258,6 +261,6 @@ Visit our [Icegram Engage Knowledge Base](https://www.google.com/search?q=https:
 
 == Upgrade Notice ==
 
-= 3.1.52 =
-* Improvement: Improved gallery data loading and caching for better performance and reliability.
+= 3.1.53 =
+* Improvement: Removed unused template gallery data from autoloaded options
 

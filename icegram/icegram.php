@@ -3,7 +3,7 @@
  * Plugin Name: Icegram Engage – Popups, Optins, CTAs & Lead Generation
  * Plugin URI: https://www.icegram.com/
  * Description: Create high-converting popups, email optins, and CTAs in minutes. Capture leads, grow your email list, and convert visitors into customers—without coding.
- * Version: 3.1.52
+ * Version: 3.1.53
  * Tested up to: 7.1
  * Requires PHP: 7.1
  * Author: icegram
@@ -128,7 +128,7 @@ if ( ! defined( 'ICEGRAM_PLUGIN_FILE' ) ) {
 }
 
 if ( ! defined( 'ICEGRAM_PLUGIN_VERSION' ) ) {
-  	define( 'ICEGRAM_PLUGIN_VERSION', '' );
+  	define( 'ICEGRAM_PLUGIN_VERSION', '3.1.53' );
 }
 
 if ( ! defined( 'ICEGRAM_PRODUCT_ID' ) ) {
